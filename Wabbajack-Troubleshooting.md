@@ -32,7 +32,7 @@ This can happen when we update the modlist. Check if a new update is available a
 
 **"Wabbajack could not find my game folder"**:
 
-Wabbajack will not work with a pirated version of the game. If you own the game on Steam, but get this error, go back to the [beginning](#first-time-installation) and make sure everything is set up correctly.
+The reason for this can be that you use a pirated version of the game, and that will not work with Wabbajack. It can also happen if you install Skyrim while Wabbajack was already running. Restart your PC, that should fix it. If you own the game on Steam, but get this error still after a PC restart, go back to the [beginning](#first-time-installation) and make sure everything is set up correctly.
 
 **"Windows is reporting that a virus has been detected"**:
 
