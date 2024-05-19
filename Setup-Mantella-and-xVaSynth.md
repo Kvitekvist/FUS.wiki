@@ -1,4 +1,4 @@
-# Mantella and requirements
+# Requirements for the AI mods
 For Mantella to work we need a few things set up.
 1. xVaSynth - Contains voice files and lip animations
 2. Mantella Program - Connects your voice with the NPCs using GPT and other ML models.
@@ -49,28 +49,36 @@ After having reinstalled xVaSynth, you now need to configure it.
 2. Right click on xVaSynth.exe and choose "Execute with VFS"
 3. Press "Esc" on the keyboard to get rid if the popup.
 ![xVaSynth Welcome](https://github.com/Kvitekvist/FUS/blob/main/Mantella/vasynth%20welcome.png?raw=true)
+
 4. Click on the æ icon in the top right
 
 ![æ](https://github.com/Kvitekvist/FUS/blob/main/Mantella/vasynth%20%C3%A6.png?raw=true)
+
 5. Now click on CMUDict in the top left.
 
 ![CMUDict](https://github.com/Kvitekvist/FUS/blob/main/Mantella/vasynth%20cmudict.png?raw=true)
+
 6. Next, click on the "Enable all" option in the bottom left.
 
 ![Enable all](https://github.com/Kvitekvist/FUS/blob/main/Mantella/xvasynth%20enable%20all.png?raw=true)
+
 7. Click save in the bottom right.
 
 ![Save1](https://github.com/Kvitekvist/FUS/blob/main/Mantella/xvasynth%20save1.png?raw=true)
+
 8. Press Close on the popup, then press Esc on the keyboard to close the æ window.
 
 ![Close1](https://github.com/Kvitekvist/FUS/blob/main/Mantella/xvasynth%20close%201.png?raw=true)
+
 9. Click on the jiggsaw icon in the top right (Plugins).
 
 ![Plugins](https://github.com/Kvitekvist/FUS/blob/main/Mantella/xvasynth%20plugins%20icon.png?raw=true)
+
 10. Now tick the checkbox to enbable ".lip and .fuz file maker"
 11. Click apply in the bottom right.
 
 ![Enable all plugins](https://github.com/Kvitekvist/FUS/blob/main/Mantella/xvasynth%20enable%20plugins.png?raw=true)
+
 12. Press Close on the new popup, then press Esc on the keyboard to close the Plugins window.
 
 That is all the required setting complete. You can now close the program.
