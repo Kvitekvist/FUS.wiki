@@ -6,6 +6,8 @@ For Mantella to work we need a few things set up.
 
 All of these 3 mods must be active for the mod to work. In FUS and Auriel's Dream we will only support the use of GPT. If you want to use local models instead, then you can try this out but we will not give advice this as the performance will heavily depend on your hardware and not something we can replicate.
 
+We will assume you have already aquired your OpenAI GPT API key, as we do not wish to guide users on this. It involves payments and the setup on the OpenAI pages may change. Google "How to get OpenAI GPT AI key" and follow instructions from there.
+
 ## Step 1 - Insert your GPT key into the Mantella file
 As seem in the screenshot, just pase in your GPT key. Make sure there is no trailing spaces at the end of the key.
 Double click on "Mantella Software" in MO2, that will open a new window. Here you can see a file named "GPT_SECRET_KEY.txt", right click on this and click "Open". This will then open in the text editor you have set up. In here, paste in your GPT key, save and close the file.
