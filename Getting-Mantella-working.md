@@ -18,6 +18,25 @@ Activate the three mods we mentioned in the intro in the "AI Mods" category.
 ## Step 3 - Reinstall xVaSynth with MEREGE option
 Unfortuntly we have not yet found a solution to bypass a wabbajack issue with installing this correctly for users, so some extra steps are required.
 
+### 3.1 Reinstall xVaSynth (with MERGE option)
+
+Follow these steps very very carefully. Do not mess up step 7.
+![Reinstall main app](https://github.com/Kvitekvist/FUS/blob/main/Mantella/Reinstall%20Main%20App.png?raw=true)
+
+1. Tick the "Hidden Files" box so it becomes blue.
+2. Search for "main app", that should now display 1 item.
+3. Right click on it and choose "Install".
+4. A Window will pop up. Here you must right click where it says "3.0.0" and choose "Set as <data> directory"
+5. Click OK.
+6. Click ignore on the popup that says "This mod was probably NOT setup correctly". We have done it correctly.
+7. Most important step, choose the "Merge" option. If you by accident choose "Replace" then you will loose all the voice files and you will need to reinstall the modlist then start setting up this from scratch.
+
+
+
+
+
+In MO2, click on the "Downloads" tab so see all downloaded archives. Make sure "Hidden Files" is checked. Search for "main app". Right click on it, choose "Install". Now a small window has opened, showing you "Data > 3.0.0". Right click on "3.0.0" and choose "Set as <data> directory".
+
 ## Step 4 - Configure xVaSynth
 After having reinstalled xVaSynth, you now need to configure it.
 
