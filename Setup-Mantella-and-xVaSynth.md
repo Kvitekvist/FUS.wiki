@@ -84,16 +84,4 @@ After having reinstalled xVaSynth, you now need to configure it.
 That is all the required setting complete. You can now close the program.
 
 
-
-
-Now, everything is installed and ready to use.
-
-Step 5 - Launching the programs
-
-To get Mantella running you will need to launch 2 programs so that are running in the background before you press PLAY FUS.
-
-### 5.1 - Run xVaSynth.exe
-
-### 5.2 - Run Mantella.exe
-
-### 5.3 - Play FUS
+# Now, everything is installed and ready to use.
