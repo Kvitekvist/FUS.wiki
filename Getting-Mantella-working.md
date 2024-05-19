@@ -8,6 +8,8 @@ All of these 3 mods must be active for the mod to work. In FUS and Auriel's Drea
 
 ## Step 1 - Insert your GPT key into the Mantella file
 As seem in the screenshot, just pase in your GPT key. Make sure there is no trailing spaces at the end of the key.
+Double click on "Mantella Software" in MO2, that will open a new window. Here you can see a file named "GPT_SECRET_KEY.txt", right click on this and click "Open". This will then open in the text editor you have set up. In here, paste in your GPT key, save and close the file.
+![GPT Key](https://github.com/Kvitekvist/FUS/blob/main/Mantella/GPT%20Key.png?raw=true)
 
 ## Step 2 - Activate the 3 mods
 Activate the three mods we mentioned in the intro in the "AI Mods" category.
