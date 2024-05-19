@@ -31,11 +31,16 @@ Follow these steps very very carefully. Do not mess up step 7.
 6. Click ignore on the popup that says "This mod was probably NOT setup correctly". We have done it correctly.
 7. Most important step, choose the "Merge" option. If you by accident choose "Replace" then you will loose all the voice files and you will need to reinstall the modlist then start setting up this from scratch.
 
+### 3.2 Reinstall xVaSynth patch (with MERGE option)
+Follow these steps very very carefully. Do not mess up step 5.
+![Install patch](https://github.com/Kvitekvist/FUS/blob/main/Mantella/Install%20xvasynth%20patch.png?raw=true)
 
+1. Search for "v3.0.2", that should now display 1 item.
+2. Right click on it and choose "Install".
+3. A window pops up, just press OK.
+4. Another window pops up, press ignore.
+5. Most important step, choose the "Merge" option. If you by accident choose "Replace" then you will loose all the voice files and you will need to reinstall the modlist then start setting up this from scratch.
 
-
-
-In MO2, click on the "Downloads" tab so see all downloaded archives. Make sure "Hidden Files" is checked. Search for "main app". Right click on it, choose "Install". Now a small window has opened, showing you "Data > 3.0.0". Right click on "3.0.0" and choose "Set as <data> directory".
 
 ## Step 4 - Configure xVaSynth
 After having reinstalled xVaSynth, you now need to configure it.
