@@ -41,9 +41,35 @@ Follow these steps very very carefully. Do not mess up step 5.
 4. Another window pops up, press ignore.
 5. Most important step, choose the "Merge" option. If you by accident choose "Replace" then you will loose all the voice files and you will need to reinstall the modlist then start setting up this from scratch.
 
+# Now all the risky things are done, and just a few more easy steps to go.
 
 ## Step 4 - Configure xVaSynth
 After having reinstalled xVaSynth, you now need to configure it.
+1. Double click on xVaSynth
+2. Right click on xVaSynth.exe and choose "Execute with VFS"
+3. Press "Esc" on the keyboard to get rid if the popup.
+![xVaSynth Welcome](https://github.com/Kvitekvist/FUS/blob/main/Mantella/vasynth%20welcome.png?raw=true)
+4. Click on the æ icon in the top right
+![æ](https://github.com/Kvitekvist/FUS/blob/main/Mantella/vasynth%20%C3%A6.png?raw=true)
+5. Now click on CMUDict in the top left
+![CMUDict](https://github.com/Kvitekvist/FUS/blob/main/Mantella/vasynth%20cmudict.png?raw=true)
+6. Next, click on the "Enable all" option in the bottom left.
+![Enable all](https://github.com/Kvitekvist/FUS/blob/main/Mantella/xvasynth%20enable%20all.png?raw=true)
+7. Click save in the bottom right
+![Save1](https://github.com/Kvitekvist/FUS/blob/main/Mantella/xvasynth%20save1.png?raw=true)
+8. Press Close on the popup, then press Esc on the keyboard to close the æ window.
+![Close1](https://github.com/Kvitekvist/FUS/blob/main/Mantella/xvasynth%20close%201.png?raw=true)
+9. Click on the jiggsaw icon in the top right (Plugins)
+![Plugins](https://github.com/Kvitekvist/FUS/blob/main/Mantella/xvasynth%20plugins%20icon.png?raw=true)
+10. Now tick the checkbox to enbable ".lip and .fuz file maker"
+11. Click apply in the bottom right.
+![Enable all plugins](https://github.com/Kvitekvist/FUS/blob/main/Mantella/xvasynth%20enable%20plugins.png?raw=true)
+12. Press Close on the new popup, then press Esc on the keyboard to close the Plugins window.
+
+That is all the required setting complete. You can now close the program.
+
+
+
 
 Now, everything is installed and ready to use.
 
