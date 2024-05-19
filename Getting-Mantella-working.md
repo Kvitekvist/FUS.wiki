@@ -50,6 +50,7 @@ After having reinstalled xVaSynth, you now need to configure it.
 3. Press "Esc" on the keyboard to get rid if the popup.
 ![xVaSynth Welcome](https://github.com/Kvitekvist/FUS/blob/main/Mantella/vasynth%20welcome.png?raw=true)
 4. Click on the æ icon in the top right
+
 ![æ](https://github.com/Kvitekvist/FUS/blob/main/Mantella/vasynth%20%C3%A6.png?raw=true)
 5. Now click on CMUDict in the top left
 ![CMUDict](https://github.com/Kvitekvist/FUS/blob/main/Mantella/vasynth%20cmudict.png?raw=true)
