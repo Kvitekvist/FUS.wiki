@@ -25,7 +25,11 @@ After having reinstalled xVaSynth, you now need to configure it.
 3. Press "Esc" on the keyboard to get rid if the popup.
 ![xVaSynth Welcome](https://github.com/Kvitekvist/FUS/blob/main/Mantella/vasynth%20welcome.png?raw=true)
 
-5. Click on the jiggsaw icon in the top right (Plugins).
+4. Now click on "Select Game" and choose "Skyrim"
+
+![](https://github.com/Kvitekvist/FUS/blob/main/Mantella/select%20game.png?raw=true)
+
+5. Next, Click on the jiggsaw icon in the top right (Plugins).
 
 ![Plugins](https://github.com/Kvitekvist/FUS/blob/main/Mantella/xvasynth%20plugins%20icon.png?raw=true)
 
