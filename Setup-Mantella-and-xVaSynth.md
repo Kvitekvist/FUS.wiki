@@ -17,27 +17,35 @@ Double click on "Mantella Software" in MO2, that will open a new window. Here yo
 Activate the three mods we mentioned in the intro in the "AI Mods" category.
 ![AI Mods](https://github.com/Kvitekvist/FUS/blob/main/Mantella/AI%20Mods.png?raw=true)
 
+# Step 3 - Fix xVaSynth
+1. Scroll down and find the mod named Fix xVaSynth
+2. Right double click on it so a new window opens
+3. Right click on the "fix xvasynth.bat"
+4. Choose Exexute
+5. Done
 
-## Step 3 - Configure xVaSynth
+![](https://github.com/Kvitekvist/FUS/blob/main/Mantella/fix%20xvasynth.png?raw=true)
+
+## Step 4 - Configure xVaSynth
 After having reinstalled xVaSynth, you now need to configure it.
 1. Double click on xVaSynth
 2. Right click on xVaSynth.exe and choose "Execute with VFS"
 3. Press "Esc" on the keyboard to get rid if the popup.
 ![xVaSynth Welcome](https://github.com/Kvitekvist/FUS/blob/main/Mantella/vasynth%20welcome.png?raw=true)
 
-4. Now click on "Select Game" and choose "Skyrim"
+5. Now click on "Select Game" and choose "Skyrim"
 
 ![](https://github.com/Kvitekvist/FUS/blob/main/Mantella/select%20game.png?raw=true)
 
-5. Next, Click on the jiggsaw icon in the top right (Plugins).
+6. Next, Click on the jiggsaw icon in the top right (Plugins).
 
 ![Plugins](https://github.com/Kvitekvist/FUS/blob/main/Mantella/xvasynth%20plugins%20icon.png?raw=true)
 
-6. Now tick the checkbox to enbable ".lip and .fuz file maker"
-7. Click apply in the bottom right.
+7. Now tick the checkbox to enbable ".lip and .fuz file maker"
+8. Click apply in the bottom right.
 
 ![Enable all plugins](https://github.com/Kvitekvist/FUS/blob/main/Mantella/xvasynth%20enable%20plugins.png?raw=true)
 
-8. Press Close on the new popup, then press Esc on the keyboard to close the Plugins window.
+9. Press Close on the new popup, then press Esc on the keyboard to close the Plugins window.
 
 That is all the required setting complete. You can now close the program.
