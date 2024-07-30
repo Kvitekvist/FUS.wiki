@@ -23,6 +23,7 @@ Right-click the game in your Library and select Properties.
 Go to the General tab.
 Uncheck the "Enable the Steam Overlay while in-game" checkbox.
 Disabling the overlay means no achievements.
+  ![image](https://github.com/user-attachments/assets/0cb1a481-5fa2-4235-8586-b43d577613b2)
 
 # Set the Game Language to English
 Wabbajack will fail unless SkyrimVR is installed in English
