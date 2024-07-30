@@ -25,7 +25,7 @@ Uncheck the "Enable the Steam Overlay while in-game" checkbox.
 Disabling the overlay means no achievements.
 
 # Set the Game Language to English
-This modlist and 99% of all mods are in English. We do not support non-English game versions. Wabbajack will also fail file validation for other languages.
+Wabbajack will fail unless SkyrimVR is installed in English
 
 To set the language:
 
@@ -36,7 +36,7 @@ Skip this step if you haven't installed Skyrim VR yet.
 
  1. Open Steam, right-click "Skyrim VR", select Properties > Local Files > Browse.
  2. Uninstall the game.
- 3. Delete leftover content.
+ 3. Delete all files related to Skyrim.
  4. Open Windows Search, paste %LOCALAPPDATA%, and delete the Skyrim VR folder.
  5. Delete SkyrimVR folder in Users\YOURNAME\Documents\My Games\.
  
@@ -57,7 +57,7 @@ When installing Skyrim VR, select the newly created folder from the drop-down me
 
 # Start Skyrim
 
-After completing the above steps and installing Skyrim VR, start the Launcher and let it do the initial graphics check. Don't worry about these settings; the installation will replace them. Start the game and exit once you're in the main menu. This ensures that tools in Mod Organizer, included with FUS, can find the Skyrim VR folder.
+Start the game and exit once you're in the main menu. This ensures that tools in Mod Organizer, included with FUS, can find the Skyrim VR folder.
 
 # Install Wabbajack
 
