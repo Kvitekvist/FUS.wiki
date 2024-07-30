@@ -40,7 +40,7 @@ Skip this step if you haven't installed Skyrim VR yet.
  4. Open Windows Search, paste %LOCALAPPDATA%, and delete the Skyrim VR folder.
  5. Delete SkyrimVR folder in Users\YOURNAME\Documents\My Games\.
  
-### Install Skyrim
+# Install Skyrim
 
 Make sure Skyrim is uninstalled through Steam. If not, follow the cleaning steps above.
 
@@ -55,10 +55,10 @@ You don’t need to set the new folder as the default location. Simply having a 
 
 When installing Skyrim VR, select the newly created folder from the drop-down menu.
 
-### Start Skyrim
+# Start Skyrim
 
 After completing the above steps and installing Skyrim VR, start the Launcher and let it do the initial graphics check. Don't worry about these settings; the installation will replace them. Start the game and exit once you're in the main menu. This ensures that tools in Mod Organizer, included with FUS, can find the Skyrim VR folder.
 
-### Install Wabbajack
+# Install Wabbajack
 
 Download the latest release of Wabbajack from [here](https://www.wabbajack.org/#/) and place the `Wabbajack.exe` file in a working folder. **Do not** use common folders like Desktop, Downloads, or Program Files. It's best to create a Wabbajack folder near the root level of your drive, like `C:\Wabbajack`. Then run the executable. Windows may show a warning; click "more information" and then "run anyway" as Wabbajack is a trusted open-source project.
