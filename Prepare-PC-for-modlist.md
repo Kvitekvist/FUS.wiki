@@ -7,11 +7,12 @@ We doubt you need to do this since you likely already have this installed, but b
 # Install .NET version 8.0
 Ensure you have .NET v8.0 installed. Download both the desktop app x64 and the console app x64 versions from Microsoft here: https://dotnet.microsoft.com/en-us/download/dotnet/8.0/runtime
 
-# Steam Configuration
-Supersampling
+### Steam Configuration
+
+#### Supersampling
 Disable supersampling in Steam/Oculus and in-game. Set the render resolution to 100% (or 1.0 in Oculus) in both global and game-specific settings in SteamVR. Supersampling is inefficient and can cause performance drops in Skyrim VR.
 
-Note: If you join the Discord and complain about performance while using more than 100% render resolution, you will be shamed.
+**Note:** If you join the Discord and complain about performance while using more than 100% render resolution, you will be shamed.
 
 # Disable the Steam Overlay
 The Steam Overlay can sometimes cause issues with Skyrim VR. However, disabling it will prevent you from earning achievements enabled by the engine fixes mod.
