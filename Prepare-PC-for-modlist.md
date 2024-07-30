@@ -30,6 +30,8 @@ Wabbajack will fail unless SkyrimVR is installed in English
 To set the language:
 
 Open Steam Properties for Skyrim VR, go to Language tab, and select English.
+![image](https://github.com/user-attachments/assets/2aefd91b-8896-43ce-93ec-457e888aea76)
+![image](https://github.com/user-attachments/assets/d7e1d963-acda-4c5f-a6ff-34526e3aec8d)
 
 # Clean Skyrim
 Skip this step if you haven't installed Skyrim VR yet.
@@ -37,9 +39,13 @@ Skip this step if you haven't installed Skyrim VR yet.
  1. Open Steam, right-click "Skyrim VR", select Properties > Local Files > Browse.
  2. Uninstall the game.
  3. Delete all files related to Skyrim.
- 4. Open Windows Search, paste %LOCALAPPDATA%, and delete the Skyrim VR folder.
+ 4. Open Windows Search, paste %LOCALAPPDATA%, and delete the Skyrim VR folder.    
+   ![image](https://github.com/user-attachments/assets/0a6d2193-9435-489e-83c3-3ed593e0414a)
+
  5. Delete SkyrimVR folder in Users\YOURNAME\Documents\My Games\.
  
+   ![image](https://github.com/user-attachments/assets/fbce7511-9a76-448d-9fa2-5b6b46886047)
+
 # Install Skyrim
 
 Make sure Skyrim is uninstalled through Steam. If not, follow the cleaning steps above.
