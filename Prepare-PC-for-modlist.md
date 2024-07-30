@@ -8,6 +8,7 @@ This package is required for MO2 and you can download it from [Microsoft](https:
 
 # Install .NET version 8.0
 Ensure you have .NET v8.0 installed. Download both the desktop app x64 and the console app x64 versions from Microsoft here: https://dotnet.microsoft.com/en-us/download/dotnet/8.0/runtime
+![image](https://github.com/user-attachments/assets/6348cfa2-ba53-41c4-a3ed-957d1803c190)
 
 ### Steam Configuration
 
