@@ -10,7 +10,7 @@ This package is required for MO2 and you can download it from [Microsoft](https:
 Ensure you have .NET v8.0 installed. Download both the desktop app x64 and the console app x64 versions from Microsoft here: https://dotnet.microsoft.com/en-us/download/dotnet/8.0/runtime
 ![image](https://github.com/user-attachments/assets/6348cfa2-ba53-41c4-a3ed-957d1803c190)
 
-### Steam Configuration
+# Steam Configuration
 
 #### Supersampling
 Disable supersampling in Steam/Oculus and in-game. Set the render resolution to 100% (or 1.0 in Oculus) in both global AND game-specific settings in SteamVR. Supersampling is inefficient and can cause performance drops in Skyrim VR.
@@ -19,7 +19,7 @@ Disable supersampling in Steam/Oculus and in-game. Set the render resolution to 
 
 **Note:** If you join the Discord and complain about performance while using more than 100% render resolution, you will be shamed.
 
-# Disable the Steam Overlay
+## Disable the Steam Overlay
 The Steam Overlay can sometimes cause issues with Skyrim VR. However, disabling it will prevent you from earning achievements enabled by the engine fixes mod.
 
 To disable the overlay:
@@ -30,7 +30,7 @@ Uncheck the "Enable the Steam Overlay while in-game" checkbox.
 Disabling the overlay means no achievements.
   ![image](https://github.com/user-attachments/assets/0cb1a481-5fa2-4235-8586-b43d577613b2)
 
-# Set the Game Language to English
+## Set the Game Language to English
 Wabbajack will fail unless SkyrimVR is installed in English
 
 To set the language:
