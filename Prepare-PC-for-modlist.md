@@ -2,7 +2,7 @@
 
 # Install Microsoft Visual C++ Redistributable Package
 
-This package is required for MO2 and you can download it from [Microsoft](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads). Download the x64 version under "Visual Studio 2015, 2017 and 2019". [Direct link](https://aka.ms/vs/16/release/vc_redist.x64.exe) if you can't find it.
+This package is required for MO2 and you can download it from [Microsoft](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads). Download the x64 version under "Visual Studio 2015, 2017, 2019 and 2022". [Direct link](https://aka.ms/vs/16/release/vc_redist.x64.exe) if you can't find it.
 ![image](https://github.com/user-attachments/assets/edb1f41c-96ce-4fba-84d9-ba4d850fcae2)
 
 
