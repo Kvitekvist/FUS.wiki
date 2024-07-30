@@ -13,8 +13,8 @@ Ensure you have .NET v8.0 installed. Download both the desktop app x64 and the c
 ### Steam Configuration
 
 #### Supersampling
-Disable supersampling in Steam/Oculus and in-game. Set the render resolution to 100% (or 1.0 in Oculus) in both global and game-specific settings in SteamVR. Supersampling is inefficient and can cause performance drops in Skyrim VR.
-
+Disable supersampling in Steam/Oculus and in-game. Set the render resolution to 100% (or 1.0 in Oculus) in both global AND game-specific settings in SteamVR. Supersampling is inefficient and can cause performance drops in Skyrim VR.
+   *If global setting is 150 and game specific is 125 you are really doing 125% of 150%, NICHT GUT!*
 **Note:** If you join the Discord and complain about performance while using more than 100% render resolution, you will be shamed.
 
 # Disable the Steam Overlay
