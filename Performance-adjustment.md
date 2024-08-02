@@ -60,12 +60,12 @@ In FUS there are five main options to improve performance:
 
 ## A note on Oculus Quest and other Oculus (Meta) devices
 
-A very easy way to improve performance on Oculus devices is to use "OpenComposite" in the essential files selection. This will break Virtual Desktop and Mage VR (so you cannot use either of these anymore), but the added performance is worth it. You can expect a 10-20% performance improvement. 
+A very easy way to improve performance on Oculus devices is to use "OpenComposite" in the 1.1 selection of our list. This will break Mage VR, but the added performance is worth it. You can expect a 10-20% performance improvement. Great news, it is now compatible with Virtual Desktop!
 
 #### With open composite, you will see VIVE Wands instead of Quest controllers. 
 This is just a visual feature (described on opencomposite github) and there is no fix, but quest controllers and buttons still work as intended.
 
-By default, we have included an opencomposite.ini that gets placed into the folder where skyrimvr.exe is located. This is where you can adjust supersampling for Skyrim VR specifically. The default setting here is 1.0 (100%). You can increase or decrease this value to adjust supersampling, even values as low as 0.7 might make sense to save performance.
+By default, we have included an opencomposite.ini that gets placed into the root folder inside the OpenComposite mod we include. This is where you can adjust supersampling for Skyrim VR specifically. The default setting here is 1.0 (100%). You can increase or decrease this value to adjust supersampling, even values as low as 0.7 might make sense to save performance.
 
 The Quest does not make best use of the pixels, so the best is to actually subsample by setting the render resolution to 0.7 as mentioned above. Oversampling will lead to compression artifacts and the Quest cannot actually make use of the pixels since it does not get the native image via link, but a compressed version. If you find the game too blurry try slowly increasing this value back to not more than 1.0 again.
 
@@ -74,7 +74,6 @@ If you use OpenComposite, then set the ss in the opencomposite.ini, have all oth
 If you do not use OpenComposite, then set the ss in steamVR, have all other options set to 1.0.
 
 ### Stuff that doesn't work with OpenComposite
-1. Virtual Desktop
-3. MageVR
+1. MageVR
 
 If you do not want to use OpenComposite, we recommend using Fixed Foveated Rendering instead (see above).
