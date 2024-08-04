@@ -19,7 +19,9 @@ Understand we are not saying it is bad, this is PERSONAL PREFERENCE. I, prefer i
 
 ## Download Issues
 ![image](https://github.com/user-attachments/assets/58b7e7e5-8b71-49a5-bba2-19123d824ae9)
+
 Following image is usually 100% due to not being in English:
+
 ![image](https://github.com/user-attachments/assets/4a2f5f27-51b5-4b45-9bb3-d66cd5fe39f1)
 
 This is a common issue some of you may come across. We have a few solutions:
