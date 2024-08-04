@@ -10,7 +10,7 @@ I will show to different pictures below to help explain.
 
 * There is setting that is typically enabled that may change the color scheme for your game slightly. 
    * It is The COLOR VIBRANCE option.
-Understand we are not saying it is bad to you as this is ENTIRELY personal preference. I, prefer it off as to me it gives an unnatural tone. This is more so you are informed outside factors could be changing your visuals outside of our list. 
+Understand we are not saying it is bad, this is PERSONAL PREFERENCE. I, prefer it off as to me it gives an unnatural tone. This is more so you are informed outside factors could be changing your visuals outside of our list. 
 * Further discussion with the VD folks revealed it is something almost every hmd does and each do so differently, though, VD allows you to disabled it for further user preference.
 ##### Enabled:
 ![image](https://github.com/user-attachments/assets/9a716ecb-f238-4e13-8946-28fb05c3f8d9)
