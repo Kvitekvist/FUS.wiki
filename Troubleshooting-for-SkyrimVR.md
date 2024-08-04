@@ -38,7 +38,7 @@ This is a common issue some of you may come across. We have a few solutions:
 * You may need to manually download the mods - Be sure to download the correct version we use (may need to ask in our discord as there are multiple versions and it is hard to remember which on it is exactly)
 * Do not forget the number 1 rule of IT: Restart it. Restart WJ, if still unsuccessful, Restart computer. Sometimes *it just works*
     
-    ![image](https://github.com/user-attachments/assets/5d188d4e-3132-4635-9ae8-28116bb49c8a)
+            ![image](https://github.com/user-attachments/assets/a17b85bb-fd2f-4063-bee4-3222f730c5b3)
 
 * Sometimes your Firewall could be blocking something so make sure you set exceptions(google can help with that I don't know what antivirus/firewall you are using)
 * Rarely, but possible, is you are being blocked by your ISP. A VPN will usually solve this one. 
