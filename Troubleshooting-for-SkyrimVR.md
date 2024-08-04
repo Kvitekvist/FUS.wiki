@@ -16,3 +16,16 @@ Understand we are not saying it is bad, this is PERSONAL PREFERENCE. I, prefer i
 ![image](https://github.com/user-attachments/assets/9a716ecb-f238-4e13-8946-28fb05c3f8d9)
 ##### Disabled:
 ![image](https://github.com/user-attachments/assets/f6339cad-9df5-4e93-a9b6-d1f82e4317fe)
+
+## Download Issues
+![image](https://github.com/user-attachments/assets/58b7e7e5-8b71-49a5-bba2-19123d824ae9)
+This is a common issue some of you may come across. WE have a few solutions.
+* Ensure Skyrim is set to ENGLISH (as per the preparing PC instructions)
+* Log out of Nexus and back in through Wabbajack: Look for the gear in top right corner
+* Ensure your drive has enough space
+* Ensure your install folders are correct (see preparing PC for the modlist)
+* You may need to install from the disk: 
+* You may need to manually download the mods - Be sure to download the correct version we use (may need to ask in our discord as there are multiple versions and it is hard to remember which on it is exactly)
+* Do not forget the number 1 rule of IT: Restart it. Restart WJ, if still unsuccessful, Restart computer. Sometimes *it just works* insert TODD HOWARD MEME in your head here.
+* Sometimes your Firewall could be blocking something so make sure you set exceptions(google can help with that I don't know what antivirus/firewall you are using)
+* Rarely, but possible, is you are being blocked by your ISP. A VPN will usually solve this one. 
