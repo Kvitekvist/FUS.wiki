@@ -19,7 +19,9 @@ Understand we are not saying it is bad, this is PERSONAL PREFERENCE. I, prefer i
 
 ## Download Issues
 ![image](https://github.com/user-attachments/assets/58b7e7e5-8b71-49a5-bba2-19123d824ae9)
-This is a common issue some of you may come across. WE have a few solutions.
+
+This is a common issue some of you may come across. We have a few solutions:
+
 * Ensure Skyrim is set to ENGLISH (as per the preparing PC instructions)
 * Log out of Nexus and back in through Wabbajack: Look for the gear in top right corner
 * Ensure your drive has enough space
