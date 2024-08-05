@@ -19,5 +19,3 @@ If you run into any issues see the [wabbajack troubleshooting page](https://gith
 Here is a nice video guide created by one of our community managers!
 
 https://youtu.be/OftN6SQIX-g?si=i999lMseiLLZRBBu
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/OftN6SQIX-g?si=3SBfIc51KXFurGZR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
