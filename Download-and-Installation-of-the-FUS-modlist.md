@@ -18,4 +18,4 @@ If you run into any issues see the [wabbajack troubleshooting page](https://gith
 
 Here is a nice video guide created by one of our community managers!
 
-https://youtu.be/OftN6SQIX-g?si=i999lMseiLLZRBBu
+https://youtu.be/OftN6SQIX-g?si=-oJy7j0eX38arrrA
