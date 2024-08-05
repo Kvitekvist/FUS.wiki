@@ -16,6 +16,6 @@ Wait for Wabbajack to finish. Potentially you need to restart Wabbajack, if it f
 
 If you run into any issues see the [wabbajack troubleshooting page](https://github.com/Kvitekvist/FUS/wiki/Wabbajack-Troubleshooting). 
 
-Here is a nice video guide created by one of our community managers!
+## Here is a nice video guide created by one of our community managers!
 
-https://youtu.be/OftN6SQIX-g?si=-oJy7j0eX38arrrA
+https://youtu.be/OftN6SQIX-g?si=g59kTq7DvyL3MYth
