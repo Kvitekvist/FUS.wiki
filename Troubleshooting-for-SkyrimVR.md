@@ -44,4 +44,4 @@ This is a common issue some of you may come across. We have a few solutions:
 * Rarely, but possible, is you are being blocked by your ISP. A VPN will usually solve this one. 
 
 ## I can't Fast Travel!?!
-* This could be caused by Sunhelm, the simple survival mod we include, there is a setting in its mod menu that disables fast travel. Disable that *disabler* and you can fast travel whilst still having your survival stuff for *yuh immersion*.
+* This could be caused by Sunhelm, the simple survival mod we include, there is a setting in its mod menu that disables fast travel. Disable that *disabler* and you can fast travel whilst still having your survival stuff for *yuh immersion*. Thanks to Ninjabee in our discord informing us on that on!
