@@ -15,3 +15,6 @@ If this is set, just open Wabbajack and browse the mod lists, you can filter for
 Wait for Wabbajack to finish. Potentially you need to restart Wabbajack, if it fails first try. This is fine, though, because Wabbajack saves everything even when it crashes :)
 
 If you run into any issues see the [wabbajack troubleshooting page](https://github.com/Kvitekvist/FUS/wiki/Wabbajack-Troubleshooting). 
+
+Here is a nice video guide created by one of our community managers!
+https://youtu.be/OftN6SQIX-g?si=i999lMseiLLZRBBu
