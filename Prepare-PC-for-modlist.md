@@ -1,5 +1,12 @@
 [Back to Readme](https://github.com/Kvitekvist/FUS/blob/main/README.md)
 
+# Video Guide
+This was created by one of our very own community managers! 
+
+https://youtu.be/OftN6SQIX-g?si=ZsBpHX0U0QKycjH5
+
+
+
 # Install Microsoft Visual C++ Redistributable Package
 
 This package is required for MO2 and you can download it from [Microsoft](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads). Download the x64 version under "Visual Studio 2015, 2017, 2019 and 2022". [Direct link](https://aka.ms/vs/16/release/vc_redist.x64.exe) if you can't find it.
