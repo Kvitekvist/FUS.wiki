@@ -1,5 +1,10 @@
 [Back to Readme](https://github.com/Kvitekvist/FUS/blob/main/README.md)
 
+## Here is a nice video guide created by one of our community managers!
+
+https://youtu.be/OftN6SQIX-g?si=ZsBpHX0U0QKycjH5
+
+
 # Downloading and Installing
 
 Check and make sure your [PC is prepared for the modlist](https://github.com/Kvitekvist/FUS/wiki/Prepare-PC-for-modlist).
@@ -16,6 +21,3 @@ Wait for Wabbajack to finish. Potentially you need to restart Wabbajack, if it f
 
 If you run into any issues see the [wabbajack troubleshooting page](https://github.com/Kvitekvist/FUS/wiki/Wabbajack-Troubleshooting). 
 
-## Here is a nice video guide created by one of our community managers!
-
-https://youtu.be/OftN6SQIX-g?si=ZsBpHX0U0QKycjH5
