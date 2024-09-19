@@ -50,7 +50,7 @@ When this has finished running, place the output into Texgen_output. Alternative
 
 ## DynDOLOD
 
-This will create the final LODs. Run `DynDOLODx64` in MO2, then select `Advanced >>>`, then you have three presets provided by us:
+This will create the final LODs. It requires an up-to-date TexGen. Run `DynDOLODx64` in MO2, then select `Advanced >>>`, then you have three presets provided by us:
 
 * Low: uses low standard DynDOLOD settings and billboard tree LODs
 * Mid: uses medium standard DynDOLOD settings and performance 3D tree LODs -> FUS default option
