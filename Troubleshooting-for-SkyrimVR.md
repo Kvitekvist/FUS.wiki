@@ -1,7 +1,18 @@
 ## ROOT Clearing Error
 ![image](https://github.com/user-attachments/assets/0b52602c-3688-455f-a885-e5246c942f35)
 ### Solution:
-* Check your Task Manager(TM) and ensure SkyrimVR is not running in the background. Sometimes it likes to be a lil punk and not fully close, bringing this error about. Close Skyrim with TM and try running a root clear in MO2 again.
+1. In MO2, Press the Jiggsaw icon, then choose Root builder >> Clear
+2. Scroll to the bottom of the modlist, find the mod named "overwrite", right click on it and choose "Clear Overwrite".
+3. Done. You can now play the game.
+
+Continue reading to learn why this happens.
+1. You pressed unlock when MO2 was running.
+Don't press unlock. This prevents files from being placed into and removed from the skyimvr folder, causing boot issues.
+2. The game crashed.
+If the game crashes then the cleanup step is skipped, and files that should be cleaned up are not. This can cause issues if you then disable mods that placed files in the skyrimvr.
+3. There are conflicting files in the Overwrite folder
+If you enabled a mod like upscaler (DLAA, DLSS, FSR), Reshade, opencomposite, ENB (not supported by FUS), and maybe others, then these mods could place files in the overwrite folder. Meaning that if you for example disable opencomposite, then opencomposite files could remain in the overwrite folder which is allways active. When you boot, these files will be loaded and it could cause a crash \ boot fail.
+
 
 ## Color Looks Off
 I will show to different pictures below to help explain. 
