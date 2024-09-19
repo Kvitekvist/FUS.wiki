@@ -2,13 +2,11 @@
 
 # Performance adjustment
 
-First of all, we recommend playing the game on a render resolution of 100% (SteamVR) or 1.0 (Oculus). If you have an increased render resolution, your performance will suffer. On Oculus quest, we actually recommend a lower render resolution of 0.7 (see below for [Quest settings](#a-note-on-oculus-quest)).
-
-Then, FUS comes with a few options that can be changed in order to get the best performance for your system.
+FUS comes with a few options that can be changed in order to get the best performance for your system.
 
 ## How to check performance
 
-Several tools exist for this. If you have an Oculus (Meta) device, you can open the [debug tool](https://developer.oculus.com/documentation/native/pc/dg-debug-tool), then on the HUDs section "Visible HUD" dropdown choose "Performance". Then you will get an FPS and headroom counter while u play. You can also use [fpsVR](https://store.steampowered.com/app/908520/fpsVR/), or you can just use the native SteamVR Advanced Frametimer if you are on SteamVR:
+Several tools exist for this. If you have an Oculus (Meta) device, you can open the [debug tool](https://developer.oculus.com/documentation/native/pc/dg-debug-tool), then on the HUDs section "Visible HUD" dropdown choose "Performance". Then you will get an FPS and headroom counter while u play. If you use Virtual Desktop, you can enable the performance graph in the setting, where "game latency" is the most important value. You can also use [fpsVR](https://store.steampowered.com/app/908520/fpsVR/), or you can just use the native SteamVR Advanced Frametimer if you are on SteamVR:
 
 ![Frametimer](https://github.com/Kvitekvist/FUS/blob/main/images/frametimer.png)
 
