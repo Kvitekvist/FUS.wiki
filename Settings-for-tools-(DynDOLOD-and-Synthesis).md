@@ -27,7 +27,7 @@ DynDOLOD_Output (low - mid - high, depending on which option you used. You can d
 ```
 
 ## xLODGen
-The first lod files we create are the xlodgen files. This is terrain LODs. To create them, you will need to download xLODGen and set it up in MO2, we currently do not ship FUS with this tool.
+The first lod files we create are the xlodgen files. This is terrain LODs. If you have not updated the landscape, you do not need this. To create them, you will need to download [xLODGen](https://stepmodifications.org/forum/topic/13451-xlodgen-terrain-lod-beta-125-for-fnv-fo3-fo4-fo4vr-tes5-sse-tes5vr-enderal-enderalse/) and set it up in MO2, we cannot ship FUS with this tool.
 
 We are using these settings:
 
